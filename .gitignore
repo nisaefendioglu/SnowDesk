@@ -1,0 +1,7 @@
+build/
+*.mp4
+*.png.txt
+.DS_Store
+release/
+push-log.txt
+GitHub'a Gonder.command
